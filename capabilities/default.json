@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Only what the page uses: hearing from the app and dragging the window.",
+  "windows": ["main"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten", "core:window:allow-start-dragging"]
+}

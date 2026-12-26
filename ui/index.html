@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mnemosyne</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <canvas id="sky" aria-label="The sky of your memory. Arrow keys turn it; use the search field to reach a star."></canvas>
+  <canvas id="names" aria-hidden="true"></canvas>
+  <div id="strip" data-tauri-drag-region></div>
+
+  <section id="search" class="panel">
+    <div class="field">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.6 10.6 14 14"/></svg>
+      <input id="query" type="search" placeholder="Search your memory" autocomplete="off" spellcheck="false"
+             role="combobox" aria-expanded="false" aria-controls="results" aria-label="Search your memory">
+      <kbd>⌘K</kbd>
+    </div>
+    <div id="results" role="listbox" hidden></div>
+  </section>
+
+  <nav id="crumbs" class="panel" aria-label="Where you are" hidden></nav>
+
+  <section id="legend" class="panel" aria-label="What the stars are">
+    <button id="legend-toggle" class="heading" aria-expanded="true">Stars</button>
+    <div id="legend-body">
+      <div id="rows"></div>
+      <div class="colour-by">
+        <span>Colour by</span>
+        <div class="segment" role="group" aria-label="Colour by">
+          <button id="by-kind" aria-pressed="true">Kind</button>
+          <button id="by-project" aria-pressed="false">Project</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="corner">
+    <div class="zoom panel" role="group" aria-label="Movement and zoom">
+      <button id="pause" aria-label="Pause the sky" aria-pressed="false" title="Pause the sky (Space)">❚❚</button>
+      <button id="zoom-out" aria-label="Zoom out" title="Zoom out (−)">−</button>
+      <button id="zoom-in" aria-label="Zoom in" title="Zoom in (+)">+</button>
+      <button id="zoom-fit" title="Fly out to the whole sky (0)">Whole sky</button>
+    </div>
+    <div id="status" role="status"></div>
+  </section>
+
+  <aside id="pane" class="panel" aria-label="Reading" hidden></aside>
+  <div id="empty" role="status" hidden></div>
+</body>
+</html>

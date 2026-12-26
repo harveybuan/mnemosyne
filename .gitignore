@@ -1,0 +1,16 @@
+/target
+/build
+/gen/schemas
+.DS_Store
+# A memory never belongs into the repository
+*.db
+*.db-*
+*.sqlite*
+sky.bin
+# Settings and notes of whoever works on it
+/scripts/local.env
+/CLAUDE.md
+/.claude
+/.t3-state
+/.harness-mem
+/graphify-out

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Mnemosyne</string>
+  <key>CFBundleDisplayName</key><string>Mnemosyne</string>
+  <key>CFBundleIdentifier</key><string>io.github.harveybuan.mnemosyne</string>
+  <key>CFBundleExecutable</key><string>mnemosyne</string>
+  <key>CFBundleIconFile</key><string>icon</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleShortVersionString</key><string>0.0.0</string>
+  <key>CFBundleVersion</key><string>0.0.0</string>
+  <key>LSMinimumSystemVersion</key><string>13.0</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSDesktopFolderUsageDescription</key><string>To read the code maps Graphify made for projects on your Desktop. Nothing is changed or sent.</string>
+  <key>NSDocumentsFolderUsageDescription</key><string>To read the code maps Graphify made for projects in Documents. Nothing is changed or sent.</string>
+  <key>NSDownloadsFolderUsageDescription</key><string>To read the code maps Graphify made for projects in Downloads. Nothing is changed or sent.</string>
+  <key>NSRemovableVolumesUsageDescription</key><string>To read the code maps Graphify made for projects on an external drive. Nothing is changed or sent.</string>
+</dict>
+</plist>
