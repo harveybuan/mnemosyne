@@ -90,7 +90,7 @@ What a command prints goes to whoever ran it. If that is an agent with a cloud m
 
 ## Working on it
 
-`cargo test` runs the tests. [docs/architecture.md](docs/architecture.md) explains how it is built. Issues and pull requests are welcome; please never attach a real memory database or a screenshot of one. `scripts/demo.py` makes a safe one.
+`cargo test` runs the tests. [docs/architecture.md](docs/architecture.md) explains how it is built. Everyone is welcome to use and improve it: see [CONTRIBUTING.md](CONTRIBUTING.md). Please never attach a real memory database or a screenshot of one; `scripts/demo.py` makes a safe one.
 
 ## License
 
